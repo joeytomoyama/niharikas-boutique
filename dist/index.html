@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Indische Gewürze, frische Zutaten und Lieblingsprodukte nahe dem Hamburger Hauptbahnhof." />
+  <meta property="og:title" content="Niharika's Boutique" />
+  <meta property="og:description" content="Ein Stück Heimat in Hamburg." />
+  <meta property="og:image" content="/og.png" />
+  <title>Niharika's Boutique — Indische Lebensmittel in Hamburg</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="language.css" />
+</head>
+<body>
+  <div class="announcement" data-i18n="announcement">Frische Ware jeden Dienstag & Freitag • Heute bis 20:00 Uhr geöffnet</div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Niharika's Boutique Startseite">
+      <span class="brand-mark">N</span>
+      <span>NIHARIKA'S <em>BOUTIQUE</em></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#selection" data-i18n="navSelection">Sortiment</a>
+      <a href="#about" data-i18n="navAbout">Über uns</a>
+      <a href="#visit" data-i18n="navVisit">Besuchen</a>
+    </nav>
+    <div class="header-tools"><button class="language" aria-label="Sprache wechseln"><b>DE</b><span>/</span> EN</button><a class="header-cta" href="#visit"><span data-i18n="directions">Route planen</span> <span>↗</span></a></div>
+    <button class="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-image" src="hero-groceries.png" alt="Rice, lentils, spices and fresh Indian ingredients in a grocery store" />
+      <div class="hero-shade"></div>
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span></span><b data-i18n="eyebrow">Indische Lebensmittel im Herzen Hamburgs</b></div>
+        <h1 data-i18n="heroTitle">Ein Stück<br/><i>Heimat.</i></h1>
+        <p data-i18n="heroText">Von duftenden Gewürzen über frisches Gemüse bis zu vertrauten Lieblingsprodukten — alles nur wenige Schritte vom Hamburger Hauptbahnhof.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#selection"><span data-i18n="explore">Sortiment entdecken</span> <span>→</span></a>
+          <a class="button ghost" href="#visit" data-i18n="findStore">Laden finden</a>
+        </div>
+      </div>
+      <div class="hero-note"><b>नमस्ते</b><span>Namaste, Hamburg.</span></div>
+    </section>
+
+    <section class="trust-strip" aria-label="Store benefits">
+      <div><b>500+</b><span data-i18n="statProducts">Produkte aus ganz Indien</span></div>
+      <div><b>2 Min.</b><span data-i18n="statStation">vom Hauptbahnhof</span></div>
+      <div><b data-i18n="statFreshTitle">Frisch</b><span data-i18n="statFresh">zweimal pro Woche geliefert</span></div>
+      <div><b data-i18n="statLocalTitle">Lokal</b><span data-i18n="statLocal">persönlich & herzlich</span></div>
+    </section>
+
+    <section class="selection section" id="selection">
+      <div class="section-intro reveal">
+        <span class="kicker" data-i18n="selectionKicker">Eine Welt voller Geschmack</span>
+        <h2 data-i18n="selectionTitle">Deine Lieblingsprodukte,<br/><i>alle an einem Ort.</i></h2>
+        <p data-i18n="selectionText">Fülle deine Vorräte auf, finde die besondere Zutat oder entdecke etwas Neues. Sorgfältig ausgewählte Klassiker für Küchen, die mit Herz kochen.</p>
+      </div>
+      <div class="category-grid">
+        <article class="category large reveal">
+          <div class="category-art spices"><span>✦</span></div>
+          <div class="category-copy"><small>01</small><h3 data-i18n="cat1">Gewürze & Masalas</h3><p data-i18n="cat1Text">Ganz, gemahlen und perfekt gemischt.</p></div>
+        </article>
+        <article class="category reveal">
+          <div class="category-art rice"><span>○</span></div>
+          <div class="category-copy"><small>02</small><h3 data-i18n="cat2">Reis, Dal & Atta</h3><p data-i18n="cat2Text">Die Basis für jeden Tag — in großer Auswahl.</p></div>
+        </article>
+        <article class="category reveal">
+          <div class="category-art fresh"><span>◇</span></div>
+          <div class="category-copy"><small>03</small><h3 data-i18n="cat3">Frisch & Tiefgekühlt</h3><p data-i18n="cat3Text">Gemüse, Kräuter, Brote und mehr.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="pattern" aria-hidden="true"></div>
+      <div class="about-copy reveal">
+        <span class="kicker light" data-i18n="aboutKicker">Mehr als ein Lebensmittelgeschäft</span>
+        <h2 data-i18n="aboutTitle">Gutes Essen beginnt mit <i>den richtigen Zutaten.</i></h2>
+        <p data-i18n="aboutText">Wir kennen die Freude, genau die Marke, das Gewürz oder den Snack wiederzufinden, an den man sich von zu Hause erinnert. Deshalb vereinen unsere Regale beliebte Klassiker und neue Entdeckungen — mit persönlicher Beratung.</p>
+        <div class="quote" data-i18n="quote">„Komm für das Masala. Bleib für das Gespräch.“</div>
+      </div>
+    </section>
+
+    <section class="visit section" id="visit">
+      <div class="visit-card reveal">
+        <span class="kicker" data-i18n="visitKicker">Komm vorbei und sag Namaste</span>
+        <h2 data-i18n="visitTitle">Mitten in<br/><i>St. Georg.</i></h2>
+        <p class="muted" data-i18n="visitText">Der schnelle Stopp auf dem Heimweg — bequem erreichbar mit S-Bahn, U-Bahn und Bus.</p>
+        <div class="details">
+          <div><span data-i18n="addressLabel">Adresse</span><b>Bremer Reihe 12<br/>20099 Hamburg</b></div>
+          <div><span data-i18n="hoursLabel">Öffnungszeiten</span><b data-i18n="hours">Mo–Sa · 09:00–20:00<br/>Sonntag · Geschlossen</b></div>
+        </div>
+        <a class="button dark" href="https://maps.google.com/?q=Bremer+Reihe+12%2C+20099+Hamburg" target="_blank" rel="noreferrer"><span data-i18n="openMaps">In Google Maps öffnen</span> <span>↗</span></a>
+        <small class="demo-note" data-i18n="demoNote">Demo: Öffnungszeiten bitte vor Veröffentlichung bestätigen.</small>
+      </div>
+      <div class="map" aria-label="Stylised map showing the store near Hamburg Hauptbahnhof">
+        <div class="street s1"></div><div class="street s2"></div><div class="street s3"></div><div class="street s4"></div>
+        <div class="station">HAMBURG<br/><b>HAUPTBAHNHOF</b></div>
+        <div class="pin"><span>N</span><b>Niharika's Boutique</b><small data-i18n="walk">2 Min. zu Fuß</small></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">N</span><span>NIHARIKA'S <em>BOUTIQUE</em></span></a>
+    <p data-i18n="footerTag">Indische Lebensmittel. Hamburger Herz.</p>
+    <p>© 2026 Niharika's Boutique <span>·</span> <span data-i18n="demoWebsite">Demo-Website</span></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
