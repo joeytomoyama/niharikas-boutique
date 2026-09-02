@@ -1,0 +1,1 @@
+.header-tools{display:flex;align-items:center;gap:26px}.language{border:1px solid var(--line);background:transparent;padding:8px 10px;font:inherit;font-size:11px;cursor:pointer;color:var(--ink)}.language span{color:#a18776;margin:0 3px}@media(max-width:850px){.header-tools .header-cta{display:none}.header-tools{margin-left:auto;margin-right:15px}}
