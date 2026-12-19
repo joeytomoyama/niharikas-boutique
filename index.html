@@ -1,18 +1,19 @@
 <!doctype html>
-<html lang="en">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Indische Gewürze, frische Zutaten und Lieblingsprodukte nahe dem Hamburger Hauptbahnhof." />
+  <meta name="description" content="Indische Lebensmittel und Bollywood-Mode nahe dem Hamburger Hauptbahnhof." />
   <meta property="og:title" content="Niharika's Boutique" />
   <meta property="og:description" content="Ein Stück Heimat in Hamburg." />
   <meta property="og:image" content="/og.png" />
-  <title>Niharika's Boutique — Indische Lebensmittel in Hamburg</title>
+  <title>Niharika's Boutique — Indische Lebensmittel & Bollywood-Mode</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="language.css" />
+  <link rel="stylesheet" href="fashion.css" />
 </head>
 <body>
   <div class="announcement" data-i18n="announcement">Frische Ware jeden Dienstag & Freitag • Heute bis 20:00 Uhr geöffnet</div>
@@ -23,6 +24,7 @@
     </a>
     <nav aria-label="Main navigation">
       <a href="#selection" data-i18n="navSelection">Sortiment</a>
+      <a href="#fashion" data-i18n="navFashion">Mode</a>
       <a href="#about" data-i18n="navAbout">Über uns</a>
       <a href="#visit" data-i18n="navVisit">Besuchen</a>
     </nav>
@@ -35,9 +37,9 @@
       <img class="hero-image" src="hero-groceries.png" alt="Rice, lentils, spices and fresh Indian ingredients in a grocery store" />
       <div class="hero-shade"></div>
       <div class="hero-copy reveal">
-        <div class="eyebrow"><span></span><b data-i18n="eyebrow">Indische Lebensmittel im Herzen Hamburgs</b></div>
-        <h1 data-i18n="heroTitle">Ein Stück<br/><i>Heimat.</i></h1>
-        <p data-i18n="heroText">Von duftenden Gewürzen über frisches Gemüse bis zu vertrauten Lieblingsprodukten — alles nur wenige Schritte vom Hamburger Hauptbahnhof.</p>
+        <div class="eyebrow"><span></span><b data-i18n="eyebrow">Indische Lebensmittel & Bollywood-Mode in Hamburg</b></div>
+        <h1 data-i18n="heroTitle">Geschmack trifft<br/><i>Glamour.</i></h1>
+        <p data-i18n="heroText">Duftende Gewürze, vertraute Lieblingsprodukte und farbenfrohe indische Mode — alles unter einem Dach, nur wenige Schritte vom Hauptbahnhof.</p>
         <div class="hero-actions">
           <a class="button primary" href="#selection"><span data-i18n="explore">Sortiment entdecken</span> <span>→</span></a>
           <a class="button ghost" href="#visit" data-i18n="findStore">Laden finden</a>
@@ -47,7 +49,7 @@
     </section>
 
     <section class="trust-strip" aria-label="Store benefits">
-      <div><b>500+</b><span data-i18n="statProducts">Produkte aus ganz Indien</span></div>
+      <div><b>2 Welten</b><span data-i18n="statProducts">Lebensmittel & Mode</span></div>
       <div><b>2 Min.</b><span data-i18n="statStation">vom Hauptbahnhof</span></div>
       <div><b data-i18n="statFreshTitle">Frisch</b><span data-i18n="statFresh">zweimal pro Woche geliefert</span></div>
       <div><b data-i18n="statLocalTitle">Lokal</b><span data-i18n="statLocal">persönlich & herzlich</span></div>
@@ -56,8 +58,8 @@
     <section class="selection section" id="selection">
       <div class="section-intro reveal">
         <span class="kicker" data-i18n="selectionKicker">Eine Welt voller Geschmack</span>
-        <h2 data-i18n="selectionTitle">Deine Lieblingsprodukte,<br/><i>alle an einem Ort.</i></h2>
-        <p data-i18n="selectionText">Fülle deine Vorräte auf, finde die besondere Zutat oder entdecke etwas Neues. Sorgfältig ausgewählte Klassiker für Küchen, die mit Herz kochen.</p>
+        <h2 data-i18n="selectionTitle">Für deine Küche.<br/><i>Für deinen Auftritt.</i></h2>
+        <p data-i18n="selectionText">Von unverzichtbaren Vorräten bis zum besonderen Outfit: Entdecke vertraute Klassiker, neue Lieblingsprodukte und Bollywood-inspirierte Looks.</p>
       </div>
       <div class="category-grid">
         <article class="category large reveal">
@@ -75,13 +77,24 @@
       </div>
     </section>
 
+    <section class="fashion" id="fashion">
+      <div class="fashion-image reveal"><img src="bollywood-fashion.png" alt="Farbenfrohe bestickte indische Kleidung und Armreifen in einer Boutique" /></div>
+      <div class="fashion-copy reveal">
+        <span class="kicker light" data-i18n="fashionKicker">Bollywood Style</span>
+        <h2 data-i18n="fashionTitle">Farbe, Glanz &<br/><i>große Auftritte.</i></h2>
+        <p data-i18n="fashionText">Entdecke Saris, Lehengas, festliche Sets, Dupattas und Accessoires in leuchtenden Farben. Für Hochzeiten, Feiern, Tanzabende — oder einfach für deinen ganz persönlichen Bollywood-Moment.</p>
+        <div class="fashion-tags"><span data-i18n="tagSaris">Saris</span><span data-i18n="tagLehengas">Lehengas</span><span data-i18n="tagAccessories">Accessoires</span><span data-i18n="tagFestive">Festliche Looks</span></div>
+        <a class="button fashion-button" href="#visit"><span data-i18n="fashionCta">Im Laden entdecken</span> <span>→</span></a>
+      </div>
+    </section>
+
     <section class="about" id="about">
       <div class="pattern" aria-hidden="true"></div>
       <div class="about-copy reveal">
-        <span class="kicker light" data-i18n="aboutKicker">Mehr als ein Lebensmittelgeschäft</span>
-        <h2 data-i18n="aboutTitle">Gutes Essen beginnt mit <i>den richtigen Zutaten.</i></h2>
-        <p data-i18n="aboutText">Wir kennen die Freude, genau die Marke, das Gewürz oder den Snack wiederzufinden, an den man sich von zu Hause erinnert. Deshalb vereinen unsere Regale beliebte Klassiker und neue Entdeckungen — mit persönlicher Beratung.</p>
-        <div class="quote" data-i18n="quote">„Komm für das Masala. Bleib für das Gespräch.“</div>
+        <span class="kicker light" data-i18n="aboutKicker">Lebensfreude aus Indien</span>
+        <h2 data-i18n="aboutTitle">Guter Geschmack hat <i>viele Farben.</i></h2>
+        <p data-i18n="aboutText">Wir bringen zwei Dinge zusammen, die Menschen verbinden: gutes Essen und besondere Kleidung. Bei uns findest du indische Alltagsprodukte, festliche Mode und persönliche Beratung in herzlicher Atmosphäre.</p>
+        <div class="quote" data-i18n="quote">„Komm für das Masala. Bleib für den Bollywood-Glanz.“</div>
       </div>
     </section>
 
@@ -107,7 +120,7 @@
 
   <footer>
     <a class="brand footer-brand" href="#top"><span class="brand-mark">N</span><span>NIHARIKA'S <em>BOUTIQUE</em></span></a>
-    <p data-i18n="footerTag">Indische Lebensmittel. Hamburger Herz.</p>
+    <p data-i18n="footerTag">Indische Lebensmittel & Bollywood-Mode. Hamburger Herz.</p>
     <p>© 2026 Niharika's Boutique <span>·</span> <span data-i18n="demoWebsite">Demo-Website</span></p>
   </footer>
   <script src="script.js"></script>
