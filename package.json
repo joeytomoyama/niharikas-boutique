@@ -1,0 +1,12 @@
+{
+  "name": "niharikas-boutique",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website for Niharika's Boutique in Hamburg",
+  "scripts": {
+    "deploy": "gh-pages -d dist"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
